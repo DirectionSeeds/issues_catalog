@@ -94,20 +94,20 @@ module IssuesCatalogHelper
               if url_thumbnail.present?
                 thumbnail = ''.html_safe
                 if youtube_movie_id.present?
-                  thumbnail << content_tag(:iframe, '', width: '300', height: '300',
+                  thumbnail << content_tag(:iframe, '', width: '200', height: '200',
                                            src: 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==',
                                            'data-src': "https://www.youtube.com/embed/#{youtube_movie_id}?autoplay=1&loop=1&playlist=#{youtube_movie_id}&mute=1&playsinline=1&rel=0&controls=0",
                                            frameborder: 0, allowfullscreen: true, class: 'lozad')
-                  thumbnail << link_to(image_tag('data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==', size: '300x300', class: 'stackForLink'),
+                  thumbnail << link_to(image_tag('data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==', size: '200x200', class: 'stackForLink'),
                                        "https://www.youtube.com/watch?v=#{youtube_movie_id}", target: :_blank, rel: 'noopenner noreferrer')
                 else
                   if MOVIE_EXTS.include?(File.extname(val_thumbnail))
                     thumbnail << video_tag('data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==',
-                                           'data-src': url_thumbnail, size: '300x300',
+                                           'data-src': url_thumbnail, size: '200x200',
                                            autoplay: true, playsinline: true, muted: true, loop: true, preload: 'none', class: 'lozad')
                   else
                     thumbnail << image_tag('data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==',
-                                           'data-src': url_thumbnail, size: '300x300',
+                                           'data-src': url_thumbnail, size: '200x200',
                                            class: 'lozad')
                   end
                   if val_image.present?
