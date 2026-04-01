@@ -329,3 +329,37 @@ table.synonyms {
 #main {
   flex-direction: row;
 }
+
+#header h1.project-title-select {
+  padding-bottom: 12px;
+  overflow: visible;
+  white-space: normal;
+}
+
+#header h1.project-title-select .select2-container {
+  width: 260px !important;
+  min-width: 260px !important;
+  font-size: 20px !important;
+  vertical-align: middle;
+}
+
+#header h1.project-title-select .select2-container--default .select2-selection--single {
+  height: 30px !important;
+  line-height: 30px !important;
+  border-radius: 16px !important;
+  box-sizing: border-box !important;
+}
+
+#header h1.project-title-select .select2-container--default .select2-selection--single .select2-selection__rendered {
+  line-height: 30px !important;
+  font-size: 20px !important;
+  padding-left: 8px !important;
+  padding-right: 28px !important;
+}
+
+#header h1.project-title-select .select2-container--default .select2-selection--single .select2-selection__arrow {
+  height: 30px !important;
+  top: 0 !important;
+  right: 6px !important;
+}
+
